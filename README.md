@@ -18,7 +18,7 @@ Go Pizza is a web application designed to make ordering pizza simple and enjoyab
 
 ## Live Demo
 
-Check out the live demo of the application [here](https://go-pizza-react.netlify.app).
+[Try Go Pizza](https://gopizza.emmanuelp.dev/)
 
 ## Installation and Setup
 
@@ -56,11 +56,6 @@ To run the application locally, follow these steps:
 
 ## Deployment
 
-This application is deployed on Netlify. To deploy your own version, follow these steps:
+Vercel deploys this site from the `main` branch. To deploy your own copy, fork the repository and import it into Vercel as a Vite project. Use `npm run build` as the build command and `dist` as the output directory.
 
-1. Sign up for a Netlify account if you haven't already.
-2. Fork the repository on GitHub.
-3. Link your repository to Netlify by following the instructions on the Netlify dashboard.
-4. Deploy your site.
-
-Netlify will automatically build and deploy your application whenever you push changes to your GitHub repository.
+Keep `vercel.json` in the project root so direct links such as `/menu` work when the page is refreshed.
